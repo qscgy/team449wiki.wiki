@@ -51,7 +51,7 @@ pressure gauge, and the pressure relief valve.
 Design Considerations
 ---------------------
 
-The output force of a cylinder is $F=PA$ where P is the working air
+The output force of a cylinder is F=PA where P is the working air
 pressure and A is the inner cross-sectional area of the cylinder. This
 should be taken into account when deciding cylinder dimensions. Another
 important thing to note is that the purpose of a cylinder is to change
