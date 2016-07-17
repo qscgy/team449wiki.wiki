@@ -1,11 +1,11 @@
-**Overview**
+##Overview
 The bandsaw is one of the largest and most commonly used machine tools. The bandsaw can cut a variety of material, but is mainly used to cut aluminum sheet metal, polycarb, and wood. 
 
-**Parts**
+##Parts
 ![Band saw](http://ccnp-certification.com/wp-content/uploads/2015/03/How-A-Band-Saw-Really-Works.png)
 ![](http://www.motherearthnews.com/~/media/Images/MEN/Editorial/Articles/Magazine%20Articles/1985/09-01/MOTHERs%20Band%20Saw%20Survey%20Choosing%20a%20Band%20Saw/095-091-01.gif)
 
-**Operation**
+##Operation
 
 To make a straight cut:
 
@@ -16,7 +16,7 @@ To make a straight cut:
 5. Remember to cut about a 1/16” from the line that you marked so that the piece can be sanded. 
 
 
-**Safety and other tips**
+##Safety and other tips
 * Tie back long hair and roll up sleeves.
 * Always keep your fingers at least 3” from the blade.
 * Never open the band saw. If a problem occurs call an adult mentor. 
