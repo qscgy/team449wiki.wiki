@@ -6,6 +6,7 @@ The bandsaw is one of the largest and most commonly used machine tools. The band
 ![](http://www.motherearthnews.com/~/media/Images/MEN/Editorial/Articles/Magazine%20Articles/1985/09-01/MOTHERs%20Band%20Saw%20Survey%20Choosing%20a%20Band%20Saw/095-091-01.gif)
 
 **Operation**
+
 To make a straight cut:
 
 1. Using a tri-square and ruler/meterstick, mark the piece you wish to cut. 
