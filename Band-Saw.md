@@ -1,9 +1,3 @@
-**Table of Contents**
-
-- Overview
-- Parts
--- Something
-
 ##Overview
 The bandsaw is one of the largest and most commonly used machine tools. The bandsaw can cut a variety of material, but is mainly used to cut aluminum sheet metal, polycarb, and wood. 
 
