@@ -8,7 +8,7 @@ The bandsaw is one of the largest and most commonly used machine tools. The band
 **Operation**
 To make a straight cut:
 1. Using a tri-square and ruler/meterstick, mark the piece you wish to cut. 
-2. Turn on the bandsaw.
+1. 2. Turn on the bandsaw.
 3. Place the piece you wish to cut on the table. 
 4. Push the piece firmly but slowly into the blade, keeping your fingers.
 5. Remember to cut about a 1/16” from the line that you marked so that the piece can be sanded. 
